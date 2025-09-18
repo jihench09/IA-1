@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jihen Chaouachi | Frontend Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-pattern {
+            background-color: #fdf2f8;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f9a8d4' fill-opacity='0.2'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
+        }
+        
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.25);
+        }
+        
+        .pink-gradient {
+            background: linear-gradient(135deg, #f9a8d4 0%, #f472b6 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen hero-pattern">
+    <!-- Hero Section -->
+    <header class="hero-header min-h-screen flex items-center justify-center px-4 py-16">
+        <div class="container mx-auto max-w-6xl">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <div class="relative">
+                        <div class="absolute -top-16 -left-8 w-40 h-40 bg-pink-200 rounded-full mix-blend-multiply filter blur-xl opacity-30"></div>
+                        <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-30"></div>
+                        
+                        <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-6 text-shadow">
+                            Hi, I'm <span class="text-pink-500">Jihen Chaouachi</span>
+                        </h1>
+                        
+                        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                            A passionate frontend developer with an eye for design and a love for creating beautiful, functional web experiences. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#projects" class="px-8 py-4 bg-pink-500 text-white rounded-full font-semibold btn-glow transition-all duration-300 transform hover:scale-105 flex items-center">
+                                <span>View My Projects</span>
+                                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                            
+                            <a href="#contact" class="px-8 py-4 border-2 border-pink-300 text-pink-500 rounded-full font-semibold transition-all duration-300 hover:bg-pink-50 flex items-center">
+                                <span>Get In Touch</span>
+                                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-80 h-80 md:w-96 md:h-96">
+                        <div class="absolute inset-0 bg-gradient-to-br from-pink-200 to-pink-400 rounded-full shadow-2xl floating"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="mb-6 inline-block bg-white p-6 rounded-2xl shadow-lg card-hover">
+                                    <i class="fas fa-code text-5xl text-pink-500"></i>
+                                    <h3 class="font-semibold mt-2">Frontend Developer</h3>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute top-10 left-0 bg-white p-4 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-paint-brush text-3xl text-pink-400"></i>
+                            <p class="text-sm mt-1">UI/UX Design</p>
+                        </div>
+                        
+                        <div class="absolute bottom-10 right-0 bg-white p-4 rounded-xl shadow-lg card-hover">
+                            <i class="fas fa-mobile-alt text-3xl text-pink-400"></i>
+                            <p class="text-sm mt-1">Responsive</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Goals Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">My Goals as a Developer</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-pink-400">
+                    <div class="text-pink-500 text-4xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Create Intuitive UIs</h3>
+                    <p class="text-gray-600">I aim to design user interfaces that are not only beautiful but also intuitive and accessible to everyone.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-pink-400">
+                    <div class="text-pink-500 text-4xl mb-4">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Build Performant Apps</h3>
+                    <p class="text-gray-600">Performance is key to user experience. I strive to create applications that are fast and efficient.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-pink-400">
+                    <div class="text-pink-500 text-4xl mb-4">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Write Clean Code</h3>
+                    <p class="text-gray-600">I believe in writing clean, maintainable code that other developers can easily understand and build upon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">My Skills</h2>
+            <p class="text-center text-gray-600 mb-16 max-w-2xl mx-auto">I specialize in these technologies and continuously work to improve my skills.</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-pink-100 w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fab fa-html5 text-5xl text-pink-600"></i>
+                    </div>
+                    <h3 class="font-semibold">HTML5</h3>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-pink-100 w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fab fa-css3-alt text-5xl text-pink-600"></i>
+                    </div>
+                    <h3 class="font-semibold">CSS3</h3>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-pink-100 w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fab fa-js-square text-5xl text-pink-600"></i>
+                    </div>
+                    <h3 class="font-semibold">JavaScript</h3>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-pink-100 w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fab fa-react text-5xl text-pink-600"></i>
+                    </div>
+                    <h3 class="font-semibold">React</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Preview -->
+    <section id="projects" class="py-20 px-4 hero-pattern">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Featured Projects</h2>
+            <p class="text-center text-gray-600 mb-16 max-w-2xl mx-auto">Here are some of the projects I've worked on that showcase my skills and passion.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 pink-gradient flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Website</h3>
+                        <p class="text-gray-600 mb-4">A fully responsive e-commerce platform with product filtering and cart functionality.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">Tailwind</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 pink-gradient flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Weather App</h3>
+                        <p class="text-gray-600 mb-4">A beautiful weather application that displays current and forecasted weather data.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">API</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">CSS3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="px-8 py-4 bg-pink-500 text-white rounded-full font-semibold btn-glow transition-all duration-300 transform hover:scale-105 inline-flex items-center">
+                    <span>See More Projects</span>
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 bg-white">
+        <div class="container mx-auto max-w-5xl px-4">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Let's Connect!</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-8">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="#" class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 hover:bg-pink-500 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                </div>
+                
+                <p class="text-gray-500">© 2023 Jihen Chaouachi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for any interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add animation to skills icons on hover
+            const skillIcons = document.querySelectorAll('.fa-html5, .fa-css3-alt, .fa-js-square, .fa-react');
+            
+            skillIcons.forEach(icon => {
+                icon.addEventListener('mouseover', function() {
+                    this.style.transform = 'scale(1.2)';
+                    this.style.transition = 'transform 0.3s ease';
+                });
+                
+                icon.addEventListener('mouseout', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 20,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
